@@ -1,0 +1,9 @@
+Flask
+Flask-Minify
+Flask-SocketIO
+python-socketio
+python-engineio
+SQLAlchemy
+psycopg2-binary
+Werkzeug
+user-agents
